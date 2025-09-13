@@ -1,0 +1,17 @@
+:root{
+  --accent-blue: #0A66C2;
+  --accent-red: #C8102E;
+  --text: #222;
+  --muted: #666;
+  --bg: #fff;
+  --card: #f8f9fb;
+}
+*{box-sizing:border-box;font-family: "Segoe UI", Roboto, Arial, sans-serif}
+body{background:linear-gradient(180deg,#ffffff 0%, #f4f7fb 100%); color:var(--text); margin:0;padding:0;}
+.container{max-width:980px;margin:28px auto;padding:22px;}
+.card{background:var(--card);padding:20px;border-radius:10px;box-shadow:0 6px 18px rgba(20,30,60,0.06)}
+h1{font-size:28px;margin:0 0 12px}
+label{display:block;margin:10px 0;font-size:15px}
+input[type="text"], input[type="email"], input[type="datetime-local"], select{width:100%;padding:10px;border-radius:6px;border:1px solid #ddd;background:white}
+.btn{display:inline-block;padding:10px 18px;border-radius:8px;background:var(--accent-blue);color:white;border:0;cursor:pointer;font-weight:600}
+.small{font-size:13px;color:var(--muted)}
